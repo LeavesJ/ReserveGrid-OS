@@ -1,0 +1,9 @@
+# Checked one by one: placeholders and test values, no real secrets.
+# A documented command with <PLAINTEXT> in place of a password.
+54f58dd0f6a9ede136f64405a8de24cfa471b416:docs/runbooks/setup-b-self-host-bitcoind.md:curl-auth-user:133
+# A made-up licence key in a unit test.
+fccc992e87901a78c18637a900d3840692662b99:services/rg-desktop/src/config.rs:generic-api-key:179
+# The WebSocket handshake header of a test script.
+2826db30d4b0e7a0fbd4a01a532b388206f38fc9:scripts/test-auth-flow.sh:generic-api-key:483
+# A made-up key in a unit test.
+4241e725fb073bce082ff9c34cf3ce32e993122b:services/rg-auth/src/db.rs:generic-api-key:639
