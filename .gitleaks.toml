@@ -6,6 +6,10 @@
 
 title = "ReserveGrid OS gitleaks config"
 
+# Load gitleaks' own rules. Without this the file has an allowlist but no rules, and finds nothing.
+[extend]
+  useDefault = true
+
 [allowlist]
   description = "False positives on example configs and schema definitions"
 
